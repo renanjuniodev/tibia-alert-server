@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "user": "admin",
+    "pass": "123",
+    "role": "admin",
+    "guildId": null,
+    "active": true
+  },
+  {
+    "id": 2,
+    "user": "renan",
+    "pass": "123",
+    "role": "leader",
+    "guildId": 1,
+    "active": true
+  },
+  {
+    "id": 3,
+    "user": "membro1",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true
+  }
+]

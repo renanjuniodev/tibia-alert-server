@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Painel do Líder</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Painel do Líder</h2>
+            <span class="badge">Tibia Alert</span>
+        </div>
+
+        <div class="top-grid">
+            <div class="card">
+                <h3>Conta</h3>
+                <div class="kv">
+                    <div class="kv-box">
+                        <strong>Usuário</strong>
+                        <p><span id="userLabel"></span></p>
+                    </div>
+                    <div class="kv-box">
+                        <strong>Guild</strong>
+                        <p><span id="guildName"></span></p>
+                    </div>
+                    <div class="kv-box">
+                        <strong>World</strong>
+                        <p><span id="guildWorld"></span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Adicionar Hunted</h3>
+                <input id="newPlayer" placeholder="Digite o nome do player" />
+                <button id="addBtn">Adicionar</button>
+                <p id="status"></p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Enviar Poke</h3>
+            <select id="pokeUser" style="width:100%; padding:12px; margin-bottom:12px; border-radius:12px;">
+                <option value="">Selecione um membro</option>
+            </select>
+            <input id="pokeMessage" placeholder="Digite a mensagem do poke" />
+            <button id="sendPokeBtn">Enviar Poke</button>
+            <p id="pokeStatus"></p>
+        </div>
+
+        <div class="card">
+            <h3>WatchList Atual</h3>
+            <div id="watchListContainer"></div>
+        </div>
+    </div>
+
+    <script src="leader.js"></script>
+</body>
+
+</html>

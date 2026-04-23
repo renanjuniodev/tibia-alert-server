@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1776981348354,
+    "fromUser": "renan",
+    "toUser": "membro1",
+    "message": "oi amigo",
+    "createdAt": "2026-04-23T21:55:48.354Z",
+    "delivered": true,
+    "deliveredAt": "2026-04-23T21:55:54.977Z"
+  },
+  {
+    "id": 1776981893897,
+    "fromUser": "renan",
+    "toUser": "membro1",
+    "message": "teste 2",
+    "createdAt": "2026-04-23T22:04:53.897Z",
+    "delivered": true,
+    "deliveredAt": "2026-04-23T22:04:59.955Z"
+  }
+]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" style="max-width: 420px;">
+    <div class="card">
+      <h2>Login Painel</h2>
+      <p>Entre com seu usuário e senha para acessar o painel.</p>
+      <input id="user" placeholder="Usuário" />
+      <input id="pass" type="password" placeholder="Senha" />
+      <button id="loginBtn">Entrar</button>
+      <p id="status"></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("loginBtn").addEventListener("click", async () => {
+      const user = document.getElementById("user").value.trim();
+      const pass = document.getElementById("pass").value.trim();
+      const status = document.getElementById("status");
+
+      status.textContent = "";
+
+      const res = await fetch("/api/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ user, pass })
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        status.textContent = data.error || "Erro no login";
+        status.className = "error";
+        return;
+      }
+
+      localStorage.setItem("panelUser", data.user);
+      localStorage.setItem("panelRole", data.role);
+
+      if (data.role === "leader" || data.role === "admin") {
+        window.location.href = "/leader.html";
+      } else {
+        status.textContent = "Seu usuário não tem painel";
+        status.className = "error";
+      }
+    });
+  </script>
+</body>
+</html>
