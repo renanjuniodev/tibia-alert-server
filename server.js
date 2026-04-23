@@ -369,6 +369,19 @@ app.post("/api/pokes/mark-delivered", (req, res) => {
 
   return res.json({ success: true });
 });
+
+
+app.get("/", (req, res) => {
+  res.redirect("/login.html");
+});
+
+app.get("/login.html", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "login.html"));
+});
+
+app.get("/leader.html", (req, res) => {
+  res.sendFile(path.join(__dirname, "public", "leader.html"));
+});
 app.listen(PORT, () => {
   console.log(`Server rodando em http://localhost:${PORT}`);
 });
