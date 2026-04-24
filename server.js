@@ -29,6 +29,10 @@ let cache = {};
 app.post("/api/login", (req, res) => {
   const { user, pass } = req.body;
 
+  if (!user || !pass) {
+    return res.status(400).json({ error: "Usuário e senha obrigatórios" });
+  }
+
   const users = readJson(usersPath);
 
   const foundUser = users.find(
@@ -42,7 +46,7 @@ app.post("/api/login", (req, res) => {
     return res.status(401).json({ error: "Login inválido" });
   }
 
-  return res.json({
+  res.json({
     user: foundUser.user,
     role: foundUser.role,
     guildId: foundUser.guildId
@@ -232,9 +236,38 @@ app.get("/api/online", async (req, res) => {
     return res.status(500).json({ error: "API falhou e sem cache" });
   }
 });
+// pass
+app.post("/api/change-password", (req, res) => {
+  const { user, oldPass, newPass } = req.body;
+
+  if (!user || !oldPass || !newPass) {
+    return res.status(400).json({ error: "Dados obrigatórios" });
+  }
+
+  const users = readJson(usersPath);
+
+  const found = users.find(
+    u => u.user.toLowerCase().trim() === user.toLowerCase().trim()
+  );
+
+  if (!found) {
+    return res.status(404).json({ error: "Usuário não encontrado" });
+  }
+
+  if (found.pass !== oldPass) {
+    return res.status(401).json({ error: "Senha atual incorreta" });
+  }
+
+  found.pass = newPass;
+
+  writeJson(usersPath, users);
+
+  res.json({ success: true });
+});
+
 // poke
 app.get("/api/leader/members", (req, res) => {
-  const { user } = req.query;
+  const { user, group = "all" } = req.query;
 
   if (!user) {
     return res.status(400).json({ error: "User required" });
@@ -254,14 +287,37 @@ app.get("/api/leader/members", (req, res) => {
     return res.status(403).json({ error: "Sem permissão" });
   }
 
-  const members = users.filter(
+  let members = users.filter(
     u => u.guildId === foundUser.guildId && u.active === true && u.role === "member"
   );
+
+  const leaderRanks = ["leader", "vice leader"];
+
+  if (group === "leaders") {
+    members = members.filter(u =>
+      leaderRanks.includes(String(u.tibia?.rank || "").toLowerCase().trim())
+    );
+  }
+
+  if (group === "hero") {
+    members = members.filter(u =>
+      String(u.tibia?.rank || "").toLowerCase().trim() === "hero"
+    );
+  }
+
+  if (group === "members") {
+    members = members.filter(u =>
+      !leaderRanks.includes(String(u.tibia?.rank || "").toLowerCase().trim())
+    );
+  }
 
   return res.json(members.map(m => ({
     id: m.id,
     user: m.user,
-    role: m.role
+    role: m.role,
+    rank: m.tibia?.rank || "",
+    level: m.tibia?.level || null,
+    vocation: m.tibia?.vocation || ""
   })));
 });
 app.post("/api/pokes/send", (req, res) => {
@@ -382,6 +438,228 @@ app.get("/login.html", (req, res) => {
 app.get("/leader.html", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "leader.html"));
 });
+
+//guild
+app.post("/api/leader/sync-guild-members", async (req, res) => {
+  const { user } = req.body;
+
+  if (!user) {
+    return res.status(400).json({ error: "User required" });
+  }
+
+  const users = readJson(usersPath);
+  const guilds = readJson(guildsPath);
+
+  const leader = users.find(
+    u => u.user.toLowerCase().trim() === String(user).toLowerCase().trim()
+  );
+
+  if (!leader) {
+    return res.status(404).json({ error: "Usuário não encontrado" });
+  }
+
+  if (leader.role !== "leader" && leader.role !== "admin") {
+    return res.status(403).json({ error: "Sem permissão" });
+  }
+
+  const guild = guilds.find(g => g.id === leader.guildId);
+
+  if (!guild) {
+    return res.status(404).json({ error: "Guild não encontrada" });
+  }
+
+  if (!guild.tibiaGuildName) {
+    return res.status(400).json({ error: "Guild Tibia não configurada" });
+  }
+
+  try {
+    const guildNameEncoded = encodeURIComponent(guild.tibiaGuildName);
+
+    const response = await axios.get(
+      `https://api.tibiadata.com/v4/guild/${guildNameEncoded}`,
+      { timeout: 15000 }
+    );
+
+    const members = response.data?.guild?.members || [];
+
+    if (!Array.isArray(members)) {
+      return res.status(500).json({ error: "Resposta inválida da TibiaData" });
+    }
+
+    const currentMemberNames = new Set(
+      members
+        .map(m => m.name)
+        .filter(Boolean)
+        .map(name => name.toLowerCase().trim())
+    );
+
+    let added = 0;
+    let reactivated = 0;
+    let deactivated = 0;
+    let updated = 0;
+
+    const now = new Date().toISOString();
+
+    for (const member of members) {
+      const playerName = member.name?.trim();
+
+      if (!playerName) continue;
+
+      const existingUser = users.find(
+        u => u.user.toLowerCase().trim() === playerName.toLowerCase()
+      );
+
+      if (!existingUser) {
+        users.push({
+          id: Date.now() + Math.floor(Math.random() * 999999),
+          user: playerName,
+          pass: "123",
+          role: "member",
+          guildId: guild.id,
+          active: true,
+          tibia: {
+            rank: member.rank || "",
+            vocation: member.vocation || "",
+            level: member.level || null,
+            joined: member.joined || "",
+            lastSync: now
+          }
+        });
+
+        added++;
+      } else {
+        if (existingUser.guildId === guild.id) {
+          existingUser.tibia = {
+            rank: member.rank || "",
+            vocation: member.vocation || "",
+            level: member.level || null,
+            joined: member.joined || "",
+            lastSync: now
+          };
+
+          if (!existingUser.active) {
+            existingUser.active = true;
+            reactivated++;
+          } else {
+            updated++;
+          }
+        }
+      }
+    }
+
+    for (const existingUser of users) {
+      if (
+        existingUser.guildId === guild.id &&
+        existingUser.role === "member" &&
+        existingUser.active === true
+      ) {
+        const existsInTibiaGuild = currentMemberNames.has(
+          existingUser.user.toLowerCase().trim()
+        );
+
+        if (!existsInTibiaGuild) {
+          existingUser.active = false;
+          existingUser.leftGuildAt = now;
+          deactivated++;
+        }
+      }
+    }
+
+    writeJson(usersPath, users);
+
+    return res.json({
+      success: true,
+      guild: guild.tibiaGuildName,
+      totalFromApi: members.length,
+      added,
+      updated,
+      reactivated,
+      deactivated
+    });
+
+  } catch (err) {
+    console.log("Erro sync guild:", err.message);
+
+    return res.status(500).json({
+      error: "Erro ao sincronizar guild",
+      details: err.message
+    });
+  }
+});
+
+//poke grupo
+app.post("/api/pokes/send-group", (req, res) => {
+  const { fromUser, group, message } = req.body;
+
+  if (!fromUser || !group || !message) {
+    return res.status(400).json({ error: "Dados obrigatórios" });
+  }
+
+  const users = readJson(usersPath);
+  const pokes = readJson(pokesPath);
+
+  const sender = users.find(
+    u => u.user.toLowerCase().trim() === fromUser.toLowerCase().trim()
+  );
+
+  if (!sender) {
+    return res.status(404).json({ error: "Remetente não encontrado" });
+  }
+
+  if (sender.role !== "leader" && sender.role !== "admin") {
+    return res.status(403).json({ error: "Sem permissão" });
+  }
+
+  const leaderRanks = ["leader", "vice leader"];
+
+  let targets = users.filter(
+    u =>
+      u.guildId === sender.guildId &&
+      u.active === true &&
+      u.role === "member"
+  );
+
+  if (group === "leaders") {
+    targets = targets.filter(u =>
+      leaderRanks.includes((u.tibia?.rank || "").toLowerCase())
+    );
+  }
+
+  if (group === "hero") {
+    targets = targets.filter(
+      u => (u.tibia?.rank || "").toLowerCase() === "hero"
+    );
+  }
+
+  if (group === "members") {
+    targets = targets.filter(
+      u => !leaderRanks.includes((u.tibia?.rank || "").toLowerCase())
+    );
+  }
+
+  let count = 0;
+
+  for (const target of targets) {
+    pokes.push({
+      id: Date.now() + Math.floor(Math.random() * 999999),
+      fromUser,
+      toUser: target.user,
+      message,
+      delivered: false,
+      createdAt: new Date().toISOString()
+    });
+
+    count++;
+  }
+
+  writeJson(pokesPath, pokes);
+
+  res.json({
+    success: true,
+    sent: count
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Server rodando em http://localhost:${PORT}`);
 });

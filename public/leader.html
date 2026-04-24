@@ -43,12 +43,27 @@
 
         <div class="card">
             <h3>Enviar Poke</h3>
+            <select id="memberGroup" style="width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 12px;">
+                <option value="all">Filtrar grupo: Todos</option>
+                <option value="leaders">Filtrar grupo: Líderes</option>
+                <option value="hero">Filtrar grupo: Hero</option>
+                <option value="members">Filtrar grupo: Membros comuns</option>
+            </select>
             <select id="pokeUser" style="width:100%; padding:12px; margin-bottom:12px; border-radius:12px;">
-                <option value="">Selecione um membro</option>
+                <option value="">Enviar para: selecione um membro</option>
             </select>
             <input id="pokeMessage" placeholder="Digite a mensagem do poke" />
-            <button id="sendPokeBtn">Enviar Poke</button>
+            <button id="sendPokeBtn">Enviar Poke Individual</button>
+            
+            <button id="sendGroupPokeBtn">Enviar para grupo</button>
             <p id="pokeStatus"></p>
+        </div>
+
+        <div class="card">
+            <h3>Sincronizar Guild</h3>
+            <p>Atualiza automaticamente os membros usando a guild do Tibia configurada no sistema.</p>
+            <button id="syncGuildBtn">Sincronizar membros</button>
+            <p id="syncGuildStatus"></p>
         </div>
 
         <div class="card">

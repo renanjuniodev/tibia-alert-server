@@ -10,7 +10,7 @@
   {
     "id": 2,
     "user": "renan",
-    "pass": "123",
+    "pass": "12345",
     "role": "leader",
     "guildId": 1,
     "active": true
@@ -21,6 +21,2932 @@
     "pass": "123",
     "role": "member",
     "guildId": 1,
-    "active": true
+    "active": false,
+    "leftGuildAt": "2026-04-24T17:52:55.059Z"
+  },
+  {
+    "id": 1777053209558,
+    "user": "Tejow Coorporative",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "Elder Druid",
+      "level": 716,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053809422,
+    "user": "Fallen Highline",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "Master Sorcerer",
+      "level": 831,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053190562,
+    "user": "Guatic on Luzibra",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "Monk",
+      "level": 8,
+      "joined": "2026-03-23",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053973602,
+    "user": "Leader Luzibra",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "Knight",
+      "level": 8,
+      "joined": "2025-12-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053586327,
+    "user": "Neew Coorporative",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "None",
+      "level": 2,
+      "joined": "2026-02-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054076255,
+    "user": "Ruuivo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Leader",
+      "vocation": "Master Sorcerer",
+      "level": 833,
+      "joined": "2025-12-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053368883,
+    "user": "Old Coy",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Vice Leader",
+      "vocation": "Royal Paladin",
+      "level": 576,
+      "joined": "2025-05-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053757142,
+    "user": "Old Kav",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Vice Leader",
+      "vocation": "Elder Druid",
+      "level": 646,
+      "joined": "2025-05-23",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053357505,
+    "user": "Nargulz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Hero",
+      "vocation": "Royal Paladin",
+      "level": 677,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053991379,
+    "user": "Old Ginka",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Hero",
+      "vocation": "Elite Knight",
+      "level": 648,
+      "joined": "2025-07-29",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054050120,
+    "user": "Alex Unit",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Exalted Monk",
+      "level": 605,
+      "joined": "2025-05-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053671008,
+    "user": "Arceed",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Elder Druid",
+      "level": 740,
+      "joined": "2025-05-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053494547,
+    "user": "Elendra Vaelthorn",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Elite Knight",
+      "level": 747,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053223956,
+    "user": "Hallgrimm",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Master Sorcerer",
+      "level": 550,
+      "joined": "2025-05-23",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054058918,
+    "user": "Indigestto de Mago",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Master Sorcerer",
+      "level": 715,
+      "joined": "2025-05-27",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054005354,
+    "user": "Krtzrak",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Exalted Monk",
+      "level": 1026,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053222574,
+    "user": "Loiro Dengozzo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Exalted Monk",
+      "level": 623,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053410901,
+    "user": "Saginha Galo Doido",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Elite Knight",
+      "level": 900,
+      "joined": "2025-09-01",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053971415,
+    "user": "Wanzzrak",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Major",
+      "vocation": "Master Sorcerer",
+      "level": 1012,
+      "joined": "2025-06-29",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054120444,
+    "user": "Mammazin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Prodigy",
+      "vocation": "Elder Druid",
+      "level": 673,
+      "joined": "2025-10-26",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053198451,
+    "user": "Old Jeremy",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Prodigy",
+      "vocation": "Exalted Monk",
+      "level": 609,
+      "joined": "2025-09-01",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053938408,
+    "user": "Old Xavy",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Prodigy",
+      "vocation": "Royal Paladin",
+      "level": 604,
+      "joined": "2025-10-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053437240,
+    "user": "Princesa Moranguinha",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Prodigy",
+      "vocation": "Elder Druid",
+      "level": 448,
+      "joined": "2025-06-16",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054079525,
+    "user": "Trapalux",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Prodigy",
+      "vocation": "Elder Druid",
+      "level": 432,
+      "joined": "2025-05-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053751928,
+    "user": "Albino Man",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Royal Paladin",
+      "level": 768,
+      "joined": "2025-08-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053368428,
+    "user": "Caster Pixell",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Royal Paladin",
+      "level": 422,
+      "joined": "2026-01-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053210989,
+    "user": "Dapsun",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Exalted Monk",
+      "level": 600,
+      "joined": "2026-01-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053870887,
+    "user": "Doutora do Sus",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elder Druid",
+      "level": 617,
+      "joined": "2025-06-14",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053197323,
+    "user": "Druida Cem Dedos",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elder Druid",
+      "level": 546,
+      "joined": "2025-12-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053539122,
+    "user": "Elite Manes",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elite Knight",
+      "level": 423,
+      "joined": "2026-01-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053567680,
+    "user": "Hippo Gloss",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elder Druid",
+      "level": 426,
+      "joined": "2026-01-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053812817,
+    "user": "Jounin de Cunha",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elite Knight",
+      "level": 361,
+      "joined": "2026-02-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054129956,
+    "user": "Juanita Danadita",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Master Sorcerer",
+      "level": 536,
+      "joined": "2026-01-06",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053570575,
+    "user": "Kogmawappp",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Exalted Monk",
+      "level": 436,
+      "joined": "2026-01-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053402519,
+    "user": "Lucky Sig",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elder Druid",
+      "level": 692,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053804612,
+    "user": "Monk Degenerado",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Exalted Monk",
+      "level": 717,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053571492,
+    "user": "Sem Nome Emingles",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Royal Paladin",
+      "level": 511,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053965242,
+    "user": "Ser giu",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elder Druid",
+      "level": 644,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053876918,
+    "user": "Taskhan",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elite Knight",
+      "level": 570,
+      "joined": "2025-12-20",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053865050,
+    "user": "Thecrush",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Rising",
+      "vocation": "Elite Knight",
+      "level": 704,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053926048,
+    "user": "Apenas Louco",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 324,
+      "joined": "2026-01-29",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053984488,
+    "user": "Bomber Lunatic",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Master Sorcerer",
+      "level": 716,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053610658,
+    "user": "Curadora semdedo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elder Druid",
+      "level": 443,
+      "joined": "2025-12-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053247188,
+    "user": "Divynoowze",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 814,
+      "joined": "2025-11-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053334451,
+    "user": "Dorinha Original",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 656,
+      "joined": "2026-01-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053793903,
+    "user": "Drianoq",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 266,
+      "joined": "2026-02-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053561633,
+    "user": "Half Plays",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 366,
+      "joined": "2025-08-01",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053282700,
+    "user": "King Mathzera",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 569,
+      "joined": "2026-03-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053966174,
+    "user": "Knight Oligarca",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 594,
+      "joined": "2025-05-25",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053226897,
+    "user": "Krattes Sorcerer",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Master Sorcerer",
+      "level": 386,
+      "joined": "2026-02-01",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053516991,
+    "user": "Luficer Mornig",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Master Sorcerer",
+      "level": 126,
+      "joined": "2025-06-29",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054055055,
+    "user": "Lukz Menino Trembolona",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elder Druid",
+      "level": 479,
+      "joined": "2025-06-24",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053931523,
+    "user": "Malecinado Kinado",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 603,
+      "joined": "2025-11-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053454897,
+    "user": "Ra Faoo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 657,
+      "joined": "2025-05-26",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053508549,
+    "user": "Raddahn",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 471,
+      "joined": "2026-02-14",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054090269,
+    "user": "Ruthless Dog",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elder Druid",
+      "level": 777,
+      "joined": "2026-03-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053576300,
+    "user": "Shadow of Lunara",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Elite Knight",
+      "level": 628,
+      "joined": "2025-10-29",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053215200,
+    "user": "Srel",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 287,
+      "joined": "2025-10-14",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054075417,
+    "user": "Vin ni",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Royal Paladin",
+      "level": 651,
+      "joined": "2026-01-25",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053246958,
+    "user": "Zero Plays",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Member",
+      "vocation": "Exalted Monk",
+      "level": 421,
+      "joined": "2025-07-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053625653,
+    "user": "Ah Lu",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 548,
+      "joined": "2025-09-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053537873,
+    "user": "Aiykrot",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 280,
+      "joined": "2025-07-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053239312,
+    "user": "Astronautatcp",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 485,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054008677,
+    "user": "Black Kalev",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 396,
+      "joined": "2025-12-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053503777,
+    "user": "Cabuloso Royal",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 228,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053363413,
+    "user": "Cacheiro Malvado",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Knight",
+      "level": 376,
+      "joined": "2026-01-10",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054105143,
+    "user": "Calabria Zikado",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 566,
+      "joined": "2025-05-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053732198,
+    "user": "Calabrinha Gorila",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 675,
+      "joined": "2025-09-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053452988,
+    "user": "Caveira da Caatinga",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 400,
+      "joined": "2025-05-23",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053786421,
+    "user": "Cesar Knock",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 454,
+      "joined": "2025-06-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053748912,
+    "user": "Delwyn",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 347,
+      "joined": "2025-06-24",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053419499,
+    "user": "Dnig",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 154,
+      "joined": "2026-01-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054093729,
+    "user": "Fake Mago",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 541,
+      "joined": "2025-05-23",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053836541,
+    "user": "Felps Cyborg",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 300,
+      "joined": "2025-11-30",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054132707,
+    "user": "Flaco Blanco",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 436,
+      "joined": "2025-06-09",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053623282,
+    "user": "Glacos",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 507,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053466940,
+    "user": "Grazzielo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 174,
+      "joined": "2026-03-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054172400,
+    "user": "Imortal Chocobo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 506,
+      "joined": "2026-02-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053325470,
+    "user": "Jarbaum the best",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 349,
+      "joined": "2025-09-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053343793,
+    "user": "Jorliny Aervin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 292,
+      "joined": "2025-06-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053539386,
+    "user": "Juniior Goouvea",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 449,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053427740,
+    "user": "Kiira",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 410,
+      "joined": "2026-02-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053331921,
+    "user": "La Bestia Pop",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 282,
+      "joined": "2026-01-11",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054005946,
+    "user": "Loord igoor",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 481,
+      "joined": "2026-01-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053966206,
+    "user": "Misael Toxicity",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 332,
+      "joined": "2025-12-09",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053403383,
+    "user": "Mith Hammerhand",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 829,
+      "joined": "2026-04-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053282684,
+    "user": "Monkkey Draggon",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 506,
+      "joined": "2025-05-27",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054073896,
+    "user": "Myrrakath Magus",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 457,
+      "joined": "2026-02-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053801781,
+    "user": "Newmiz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 513,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054090289,
+    "user": "Old Askrall",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 573,
+      "joined": "2025-11-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054088816,
+    "user": "Old Barbbattov",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 472,
+      "joined": "2026-02-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053361061,
+    "user": "Old Headsplitter",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 376,
+      "joined": "2025-12-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053918992,
+    "user": "Old Vicky",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 377,
+      "joined": "2025-10-19",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053912161,
+    "user": "Pure Forger",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 250,
+      "joined": "2025-12-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054120259,
+    "user": "Rartuig Last Try",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 459,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053677813,
+    "user": "Rodsoul",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 389,
+      "joined": "2026-01-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053419966,
+    "user": "Ronilicht",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 538,
+      "joined": "2025-12-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053696604,
+    "user": "Rowena Darkness",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 545,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053873946,
+    "user": "Royal Dipironoo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 577,
+      "joined": "2025-11-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053600250,
+    "user": "Shadowz Plays",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 372,
+      "joined": "2025-10-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053839084,
+    "user": "Siyeg",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 638,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054053651,
+    "user": "Skuullzz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 546,
+      "joined": "2025-05-28",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053661145,
+    "user": "Soh Cinho Mesmo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 433,
+      "joined": "2025-05-25",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053625994,
+    "user": "Sordonzito",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 327,
+      "joined": "2025-06-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054115132,
+    "user": "Sssesss",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 474,
+      "joined": "2025-06-09",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053446885,
+    "user": "The Digos",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elite Knight",
+      "level": 464,
+      "joined": "2026-02-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053905448,
+    "user": "The Saddest",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 462,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054103780,
+    "user": "Thu Bullsey",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 433,
+      "joined": "2026-02-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053722431,
+    "user": "Uil Alone",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 404,
+      "joined": "2026-01-11",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053382562,
+    "user": "Val Shura",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 296,
+      "joined": "2025-11-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053700818,
+    "user": "Valmir Opressor",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Master Sorcerer",
+      "level": 487,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054083021,
+    "user": "Vinifer",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 472,
+      "joined": "2025-05-24",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053969504,
+    "user": "Wi Seol",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Royal Paladin",
+      "level": 318,
+      "joined": "2026-01-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053794156,
+    "user": "Wide Jack",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 396,
+      "joined": "2025-08-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053453278,
+    "user": "Xandao Exaltado",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 502,
+      "joined": "2025-10-06",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053203141,
+    "user": "Zaksham Plays",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Elder Druid",
+      "level": 336,
+      "joined": "2025-08-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053285260,
+    "user": "Zaraki monk",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Recruta",
+      "vocation": "Exalted Monk",
+      "level": 258,
+      "joined": "2026-02-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054167824,
+    "user": "Aang Arayashiki",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 159,
+      "joined": "2026-03-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053947009,
+    "user": "Barbie Reborn",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 296,
+      "joined": "2026-03-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053895173,
+    "user": "Bloody Druida",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elder Druid",
+      "level": 277,
+      "joined": "2026-03-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054148344,
+    "user": "Boladonk",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 371,
+      "joined": "2026-01-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053337058,
+    "user": "Claire Obscur",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 275,
+      "joined": "2026-04-09",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053824265,
+    "user": "Divynowzinho",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 571,
+      "joined": "2026-01-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054162755,
+    "user": "Donke monke",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 204,
+      "joined": "2026-04-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053992754,
+    "user": "Dozaea Achala",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 213,
+      "joined": "2026-01-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054055437,
+    "user": "Emizin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 403,
+      "joined": "2025-05-24",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053203977,
+    "user": "Endia Laronis",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 171,
+      "joined": "2025-12-28",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054124566,
+    "user": "Eric Fer",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 173,
+      "joined": "2026-01-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053886479,
+    "user": "Gugah Unstoppable",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elite Knight",
+      "level": 397,
+      "joined": "2026-02-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053341388,
+    "user": "Jounin Zouada",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 252,
+      "joined": "2026-04-19",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054149106,
+    "user": "Krtzenin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 846,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053450623,
+    "user": "Lufy Monk Chan",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Monk",
+      "level": 357,
+      "joined": "2025-09-11",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053793638,
+    "user": "Monge bebo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 152,
+      "joined": "2026-03-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053757806,
+    "user": "Monja Degenerada",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 272,
+      "joined": "2025-12-28",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053402796,
+    "user": "Monk Orshabaal",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 213,
+      "joined": "2026-04-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053680400,
+    "user": "Moreno Dengozzo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 622,
+      "joined": "2026-03-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053720449,
+    "user": "Old Furios",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elite Knight",
+      "level": 157,
+      "joined": "2025-06-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053545194,
+    "user": "Old Leoz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elder Druid",
+      "level": 242,
+      "joined": "2025-09-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053416729,
+    "user": "Old Loku",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 402,
+      "joined": "2026-03-12",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053952178,
+    "user": "Old Raven",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 566,
+      "joined": "2025-12-26",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053203444,
+    "user": "Opi Klopi",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elder Druid",
+      "level": 154,
+      "joined": "2025-10-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054156100,
+    "user": "Romildinho",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Exalted Monk",
+      "level": 366,
+      "joined": "2026-04-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053350353,
+    "user": "Rondaporteiro",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elite Knight",
+      "level": 153,
+      "joined": "2025-12-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053239057,
+    "user": "Sag Galo Doido",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elder Druid",
+      "level": 425,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054115380,
+    "user": "Scarboo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 175,
+      "joined": "2025-12-28",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053877985,
+    "user": "Solvurn Askrall",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elite Knight",
+      "level": 262,
+      "joined": "2025-08-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053812355,
+    "user": "Thin White",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Royal Paladin",
+      "level": 102,
+      "joined": "2025-06-28",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053983751,
+    "user": "Viinny Nexus",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Elite Knight",
+      "level": 337,
+      "joined": "2026-03-10",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053304660,
+    "user": "Voldemortz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 179,
+      "joined": "2026-04-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053285043,
+    "user": "Wanzzz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Reserva",
+      "vocation": "Master Sorcerer",
+      "level": 922,
+      "joined": "2026-04-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053897913,
+    "user": "Kacaw",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Sem Rank",
+      "vocation": "Knight",
+      "level": 370,
+      "joined": "2026-01-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054006615,
+    "user": "Liz Fofoqueira",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Sem Rank",
+      "vocation": "Knight",
+      "level": 273,
+      "joined": "2026-02-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053682820,
+    "user": "Nemzk",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Sem Rank",
+      "vocation": "Monk",
+      "level": 508,
+      "joined": "2026-01-10",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053424781,
+    "user": "Suampalec",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Sem Rank",
+      "vocation": "Royal Paladin",
+      "level": 437,
+      "joined": "2025-06-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054165249,
+    "user": "Ahh tecnology",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 252,
+      "joined": "2026-04-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053541905,
+    "user": "Astromonk",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Exalted Monk",
+      "level": 541,
+      "joined": "2025-08-14",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053854005,
+    "user": "Atraks",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 370,
+      "joined": "2026-03-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053550959,
+    "user": "Axor Maze",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 251,
+      "joined": "2026-04-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053417032,
+    "user": "Bizooo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 238,
+      "joined": "2026-04-13",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053605847,
+    "user": "Charles Farias",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Master Sorcerer",
+      "level": 450,
+      "joined": "2026-03-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053932032,
+    "user": "Czar Malta",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 913,
+      "joined": "2025-05-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053337269,
+    "user": "Da Melhor Forma",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 287,
+      "joined": "2026-04-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053574265,
+    "user": "Darashya",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 199,
+      "joined": "2026-03-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053571413,
+    "user": "Edizenhoo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 360,
+      "joined": "2026-03-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053324905,
+    "user": "Ekcacheiro",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 312,
+      "joined": "2026-04-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053717041,
+    "user": "Emanuel do Monjaro",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 231,
+      "joined": "2026-04-12",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053553742,
+    "user": "Enfermeira Particular",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 257,
+      "joined": "2026-03-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053335667,
+    "user": "Erikkao",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 512,
+      "joined": "2026-03-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053201134,
+    "user": "Evil Ascendency",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 299,
+      "joined": "2026-03-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053935236,
+    "user": "Falldawn",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 347,
+      "joined": "2026-03-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053239474,
+    "user": "Gael Terrivel",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 369,
+      "joined": "2026-03-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053556878,
+    "user": "Healler Cotoco",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 331,
+      "joined": "2026-03-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054049381,
+    "user": "Healtex",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 158,
+      "joined": "2026-03-22",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053305929,
+    "user": "Jaspion Kamikaze",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Exalted Monk",
+      "level": 165,
+      "joined": "2026-04-05",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053619503,
+    "user": "Johnfru",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 129,
+      "joined": "2026-03-26",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053837660,
+    "user": "Kaadin So Fire",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 351,
+      "joined": "2026-04-07",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777054050891,
+    "user": "Lunityzrak",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 917,
+      "joined": "2026-04-19",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053837922,
+    "user": "Manu Byers",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 180,
+      "joined": "2026-03-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053185626,
+    "user": "Merpsith",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 406,
+      "joined": "2026-04-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053238026,
+    "user": "Ninfao Opala Turbo",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Exalted Monk",
+      "level": 252,
+      "joined": "2026-03-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053610452,
+    "user": "Notxedz",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 708,
+      "joined": "2026-03-03",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053836999,
+    "user": "Puroo Odio",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 432,
+      "joined": "2026-03-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053479090,
+    "user": "Quest Deu Ruin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Exalted Monk",
+      "level": 287,
+      "joined": "2026-04-17",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053438493,
+    "user": "Ramonera Off",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 423,
+      "joined": "2026-03-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053835169,
+    "user": "Rarai Inchou",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elder Druid",
+      "level": 233,
+      "joined": "2026-02-04",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053494029,
+    "user": "Ravenazor Luzibra",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Master Sorcerer",
+      "level": 251,
+      "joined": "2026-04-02",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053608636,
+    "user": "Roomin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 546,
+      "joined": "2026-04-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053206033,
+    "user": "Rusho",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Exalted Monk",
+      "level": 464,
+      "joined": "2026-04-09",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053885767,
+    "user": "Talash",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 174,
+      "joined": "2026-03-31",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053582736,
+    "user": "Ten Guigastrong",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 272,
+      "joined": "2026-03-15",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053346808,
+    "user": "Tony Byers",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 179,
+      "joined": "2026-03-08",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053620178,
+    "user": "Tyrokk Paladin",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 258,
+      "joined": "2026-04-21",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053859494,
+    "user": "Vieirak",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Elite Knight",
+      "level": 808,
+      "joined": "2026-04-11",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053411903,
+    "user": "Vulto Mistico",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Master Sorcerer",
+      "level": 277,
+      "joined": "2026-04-16",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
+  },
+  {
+    "id": 1777053848433,
+    "user": "Zarthos",
+    "pass": "123",
+    "role": "member",
+    "guildId": 1,
+    "active": true,
+    "tibia": {
+      "rank": "Membro Novo",
+      "vocation": "Royal Paladin",
+      "level": 401,
+      "joined": "2026-04-18",
+      "lastSync": "2026-04-24T17:52:55.059Z"
+    }
   }
 ]

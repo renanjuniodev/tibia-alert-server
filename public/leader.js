@@ -13,10 +13,15 @@ const status = document.getElementById("status");
 const addBtn = document.getElementById("addBtn");
 const newPlayerInput = document.getElementById("newPlayer");
 
+const memberGroup = document.getElementById("memberGroup");
 const pokeUser = document.getElementById("pokeUser");
 const pokeMessage = document.getElementById("pokeMessage");
 const sendPokeBtn = document.getElementById("sendPokeBtn");
 const pokeStatus = document.getElementById("pokeStatus");
+const sendGroupPokeBtn = document.getElementById("sendGroupPokeBtn");
+
+const syncGuildBtn = document.getElementById("syncGuildBtn");
+const syncGuildStatus = document.getElementById("syncGuildStatus");
 
 userLabel.textContent = panelUser;
 
@@ -38,8 +43,53 @@ async function loadGuild() {
   renderWatchList(data.watchList || []);
 }
 
+async function sendGroupPoke() {
+  const group = memberGroup.value;
+  const message = pokeMessage.value.trim();
+
+  if (!group) {
+    pokeStatus.textContent = "Selecione um grupo";
+    pokeStatus.className = "error";
+    return;
+  }
+
+  if (!message) {
+    pokeStatus.textContent = "Digite uma mensagem";
+    pokeStatus.className = "error";
+    return;
+  }
+
+  const res = await fetch("/api/pokes/send-group", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      fromUser: panelUser,
+      group,
+      message
+    })
+  });
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    pokeStatus.textContent = data.error || "Erro ao enviar poke em grupo";
+    pokeStatus.className = "error";
+    return;
+  }
+
+  pokeStatus.textContent = `Poke enviado para ${data.sent} membros`;
+  pokeStatus.className = "success";
+  pokeMessage.value = "";
+}
 async function loadMembers() {
-  const res = await fetch(`/api/leader/members?user=${encodeURIComponent(panelUser)}`);
+  const group = memberGroup ? memberGroup.value : "all";
+
+  const res = await fetch(
+    `/api/leader/members?user=${encodeURIComponent(panelUser)}&group=${encodeURIComponent(group)}`
+  );
+
   const data = await res.json();
 
   if (!res.ok) {
@@ -53,9 +103,43 @@ async function loadMembers() {
   data.forEach(member => {
     const option = document.createElement("option");
     option.value = member.user;
-    option.textContent = member.user;
+
+    const rankInfo = member.rank ? ` - ${member.rank}` : "";
+    const levelInfo = member.level ? ` - Lv ${member.level}` : "";
+
+    option.textContent = `${member.user}${rankInfo}${levelInfo}`;
     pokeUser.appendChild(option);
   });
+}
+
+async function syncGuildMembers() {
+  syncGuildStatus.textContent = "Sincronizando...";
+  syncGuildStatus.className = "";
+
+  const res = await fetch("/api/leader/sync-guild-members", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      user: panelUser
+    })
+  });
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    syncGuildStatus.textContent = data.error || "Erro ao sincronizar guild";
+    syncGuildStatus.className = "error";
+    return;
+  }
+
+  syncGuildStatus.textContent =
+    `Sincronizado: ${data.added} adicionados, ${data.updated} atualizados, ${data.reactivated} reativados, ${data.deactivated} desativados.`;
+
+  syncGuildStatus.className = "success";
+
+  await loadMembers();
 }
 
 function renderWatchList(list) {
@@ -187,6 +271,12 @@ async function sendPoke() {
 
 addBtn.addEventListener("click", addPlayer);
 sendPokeBtn.addEventListener("click", sendPoke);
+syncGuildBtn.addEventListener("click", syncGuildMembers);
+sendGroupPokeBtn.addEventListener("click", sendGroupPoke);
+
+if (memberGroup) {
+  memberGroup.addEventListener("change", loadMembers);
+}
 
 loadGuild();
 loadMembers();
