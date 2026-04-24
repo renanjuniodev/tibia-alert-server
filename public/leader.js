@@ -43,6 +43,40 @@ async function loadGuild() {
   renderWatchList(data.watchList || []);
 }
 
+async function loadMembers() {
+  const group = memberGroup ? memberGroup.value : "all";
+
+  const res = await fetch(
+    `/api/leader/members?user=${encodeURIComponent(panelUser)}&group=${encodeURIComponent(group)}`
+  );
+
+  const data = await res.json();
+
+  if (!res.ok) {
+    pokeStatus.textContent = data.error || "Erro ao carregar membros";
+    pokeStatus.className = "error";
+    return;
+  }
+
+  const membersList = document.getElementById("membersList");
+
+  membersList.innerHTML = "";
+  pokeUser.value = "";
+
+  data.forEach(member => {
+    const option = document.createElement("option");
+
+    const rankInfo = member.rank ? ` - ${member.rank}` : "";
+    const levelInfo = member.level ? ` - Lv ${member.level}` : "";
+    const vocationInfo = member.vocation ? ` - ${member.vocation}` : "";
+
+    option.value = member.user;
+    option.label = `${member.user}${rankInfo}${levelInfo}${vocationInfo}`;
+
+    membersList.appendChild(option);
+  });
+}
+
 async function sendGroupPoke() {
   const group = memberGroup.value;
   const message = pokeMessage.value.trim();
@@ -82,34 +116,6 @@ async function sendGroupPoke() {
   pokeStatus.textContent = `Poke enviado para ${data.sent} membros`;
   pokeStatus.className = "success";
   pokeMessage.value = "";
-}
-async function loadMembers() {
-  const group = memberGroup ? memberGroup.value : "all";
-
-  const res = await fetch(
-    `/api/leader/members?user=${encodeURIComponent(panelUser)}&group=${encodeURIComponent(group)}`
-  );
-
-  const data = await res.json();
-
-  if (!res.ok) {
-    pokeStatus.textContent = data.error || "Erro ao carregar membros";
-    pokeStatus.className = "error";
-    return;
-  }
-
-  pokeUser.innerHTML = `<option value="">Selecione um membro</option>`;
-
-  data.forEach(member => {
-    const option = document.createElement("option");
-    option.value = member.user;
-
-    const rankInfo = member.rank ? ` - ${member.rank}` : "";
-    const levelInfo = member.level ? ` - Lv ${member.level}` : "";
-
-    option.textContent = `${member.user}${rankInfo}${levelInfo}`;
-    pokeUser.appendChild(option);
-  });
 }
 
 async function syncGuildMembers() {
@@ -228,11 +234,11 @@ async function removePlayer(player) {
 }
 
 async function sendPoke() {
-  const toUser = pokeUser.value;
+  const toUser = pokeUser.value.trim();
   const message = pokeMessage.value.trim();
 
   if (!toUser) {
-    pokeStatus.textContent = "Selecione um membro";
+    pokeStatus.textContent = "Digite ou selecione um membro";
     pokeStatus.className = "error";
     return;
   }

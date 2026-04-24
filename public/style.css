@@ -193,3 +193,68 @@ button:active {
     width: 100%;
   }
 }
+/* ===== POKE ACTIONS ===== */
+
+.poke-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.poke-actions button {
+  flex: 1;
+}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+
+.btn-primary {
+  background: linear-gradient(135deg, #4f8cff, #3d79e6);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5a95ff, #4a86f0);
+}
+
+/* ===== BOTÃO GRUPO ===== */
+
+.btn-warning {
+  background: linear-gradient(135deg, #f59e0b, #e68900);
+  color: #111;
+}
+
+.btn-warning:hover {
+  background: linear-gradient(135deg, #ffb020, #f59e0b);
+}
+
+/* ===== INPUT SELECT MELHORADO ===== */
+
+select {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--input);
+  color: var(--text);
+  margin-bottom: 12px;
+  outline: none;
+}
+
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.18);
+}
+
+/* ===== BUSCA MAIS VISUAL ===== */
+
+#pokeUser {
+  font-weight: 600;
+}
+
+/* ===== STATUS MAIS VISÍVEL ===== */
+
+#pokeStatus {
+  margin-top: 10px;
+  font-size: 14px;
+}

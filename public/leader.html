@@ -1,78 +1,101 @@
 <!DOCTYPE html>
 <html>
-
 <head>
-    <meta charset="UTF-8" />
-    <title>Painel do Líder</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8" />
+  <title>Painel do Líder</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <div class="container">
-        <div class="card">
-            <h2>Painel do Líder</h2>
-            <span class="badge">Tibia Alert</span>
-        </div>
-
-        <div class="top-grid">
-            <div class="card">
-                <h3>Conta</h3>
-                <div class="kv">
-                    <div class="kv-box">
-                        <strong>Usuário</strong>
-                        <p><span id="userLabel"></span></p>
-                    </div>
-                    <div class="kv-box">
-                        <strong>Guild</strong>
-                        <p><span id="guildName"></span></p>
-                    </div>
-                    <div class="kv-box">
-                        <strong>World</strong>
-                        <p><span id="guildWorld"></span></p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>Adicionar Hunted</h3>
-                <input id="newPlayer" placeholder="Digite o nome do player" />
-                <button id="addBtn">Adicionar</button>
-                <p id="status"></p>
-            </div>
-        </div>
-
-        <div class="card">
-            <h3>Enviar Poke</h3>
-            <select id="memberGroup" style="width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 12px;">
-                <option value="all">Filtrar grupo: Todos</option>
-                <option value="leaders">Filtrar grupo: Líderes</option>
-                <option value="hero">Filtrar grupo: Hero</option>
-                <option value="members">Filtrar grupo: Membros comuns</option>
-            </select>
-            <select id="pokeUser" style="width:100%; padding:12px; margin-bottom:12px; border-radius:12px;">
-                <option value="">Enviar para: selecione um membro</option>
-            </select>
-            <input id="pokeMessage" placeholder="Digite a mensagem do poke" />
-            <button id="sendPokeBtn">Enviar Poke Individual</button>
-            
-            <button id="sendGroupPokeBtn">Enviar para grupo</button>
-            <p id="pokeStatus"></p>
-        </div>
-
-        <div class="card">
-            <h3>Sincronizar Guild</h3>
-            <p>Atualiza automaticamente os membros usando a guild do Tibia configurada no sistema.</p>
-            <button id="syncGuildBtn">Sincronizar membros</button>
-            <p id="syncGuildStatus"></p>
-        </div>
-
-        <div class="card">
-            <h3>WatchList Atual</h3>
-            <div id="watchListContainer"></div>
-        </div>
+  <div class="container">
+    <div class="card">
+      <h2>Painel do Líder</h2>
+      <span class="badge">Tibia Alert</span>
     </div>
 
-    <script src="leader.js"></script>
-</body>
+    <div class="top-grid">
+      <div class="card">
+        <h3>Conta</h3>
 
+        <div class="kv">
+          <div class="kv-box">
+            <strong>Usuário</strong>
+            <p><span id="userLabel"></span></p>
+          </div>
+
+          <div class="kv-box">
+            <strong>Guild</strong>
+            <p><span id="guildName"></span></p>
+          </div>
+
+          <div class="kv-box">
+            <strong>World</strong>
+            <p><span id="guildWorld"></span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Adicionar Hunted</h3>
+
+        <input id="newPlayer" placeholder="Digite o nome do player" />
+        <button id="addBtn" class="btn-primary">Adicionar</button>
+
+        <p id="status"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Enviar Poke</h3>
+
+      <select id="memberGroup" class="input">
+        <option value="all">Grupo: Todos</option>
+        <option value="leaders">Grupo: Líderes</option>
+        <option value="hero">Grupo: Hero</option>
+        <option value="members">Grupo: Membros comuns</option>
+      </select>
+
+      <input
+        id="pokeUser"
+        list="membersList"
+        placeholder="Buscar jogador pelo nome..."
+      />
+
+      <datalist id="membersList"></datalist>
+
+      <input id="pokeMessage" placeholder="Mensagem do poke..." />
+
+      <div class="poke-actions">
+        <button id="sendPokeBtn" class="btn-primary">
+          ⚔️ Enviar individual
+        </button>
+
+        <button id="sendGroupPokeBtn" class="btn-warning">
+          🔥 Enviar para grupo
+        </button>
+      </div>
+
+      <p id="pokeStatus"></p>
+    </div>
+
+    <div class="card">
+      <h3>Sincronizar Guild</h3>
+
+      <p>
+        Atualiza automaticamente os membros usando a guild do Tibia configurada no sistema.
+      </p>
+
+      <button id="syncGuildBtn" class="btn-primary">Sincronizar membros</button>
+
+      <p id="syncGuildStatus"></p>
+    </div>
+
+    <div class="card">
+      <h3>WatchList Atual</h3>
+      <div id="watchListContainer"></div>
+    </div>
+  </div>
+
+  <script src="leader.js"></script>
+</body>
 </html>
